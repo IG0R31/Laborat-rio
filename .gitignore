@@ -1,0 +1,8 @@
+## Dependências
+node_modules/
+package-lock.json
+packagel.jsons
+
+# OS
+.DS_Store
+Thumbs.db

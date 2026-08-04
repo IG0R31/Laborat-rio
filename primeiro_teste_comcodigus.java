@@ -46,3 +46,50 @@ public class ContaPoupanca extends Conta{
         }
     }
 }
+
+//////////================//////////================//////////================//////////================//////////================
+//Polimorfismo
+public class Animal {
+    public void emitirSom(){
+        System.out.println("Som genêrico");
+    }
+}
+
+public class Cachorro extends Animal { 
+    @Override
+    public void emitirSom(){
+        System.out.println("Latido");
+    }
+}
+//////////================//////////================//////////================//////////================//////////================
+//Classe Abstrata 
+public abstract class Animal {
+    public abstract void emitirSom();
+    public void dormir() {
+        System.out.println("Dormindo...");
+    }
+}
+
+//Classe concreta que herda animal
+public class Cachorro extends Animal{
+    @Override
+    public void emitirSom(){
+        System.out.println("Latindo!");
+    }
+}
+
+//////////================//////////================//////////================//////////================//////////================
+//Interface
+public interface Forma {
+    double calcularArea();
+}
+public class Circulo implements Forma {
+    private double raio;
+    public Circulo(double r) {
+        this.raio = r;
+    }
+
+    public double calcularArea() {
+    return Math.PI ∗ raio ∗ raio;
+    }
+}
