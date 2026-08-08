@@ -6,3 +6,8 @@ packagel.jsons
 # OS
 .DS_Store
 Thumbs.db
+.idea
+*.iml
+
+# Build
+out/
