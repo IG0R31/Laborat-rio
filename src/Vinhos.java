@@ -3,7 +3,7 @@ public class Vinhos extends Item {
     private int disponivel;
 
     public Vinhos(String tipo, String nome, int disponivel){
-        super(tipo, disponivel);
+        super(nome, disponivel);
         this.tipo = tipo;
         this.disponivel = disponivel;
     }
